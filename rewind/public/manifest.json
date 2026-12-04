@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "remnote_rewind",
+  "name": "RemNote Rewind",
+  "author": "grayspider",
+  "repoUrl": "https://github.com/grayspider/remnote-plugins",
+  "version": {
+    "major": 0,
+    "minor": 0,
+    "patch": 1
+  },
+  "theme": [],
+  "enableOnMobile": false,
+  "description": "Your year in RemNote as an animated story: Rems written, reviews, streaks, study habits, your nemesis card and your study personality.",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "Read"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "rem_reminders",
+  "name": "Rem Reminders",
+  "author": "grayspider",
+  "repoUrl": "https://github.com/grayspider/remnote-plugins",
+  "version": {
+    "major": 0,
+    "minor": 0,
+    "patch": 1
+  },
+  "theme": [],
+  "enableOnMobile": false,
+  "description": "Set reminders on any Rem, and get reminded about to-dos with dates. Snooze, mark done or jump to the Rem from the alert.",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "ReadCreateModify"
+    }
+  ]
+}

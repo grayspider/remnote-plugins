@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "knowledge_bubble_graph",
+  "name": "Knowledge Bubble Graph",
+  "author": "grayspider",
+  "repoUrl": "https://github.com/grayspider/remnote-plugins",
+  "version": {
+    "major": 0,
+    "minor": 0,
+    "patch": 1
+  },
+  "theme": [],
+  "enableOnMobile": false,
+  "description": "An animated force graph of your folders and documents. Each bubble is sized by how many Rems it holds; lines show what contains and references what.",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "Read"
+    }
+  ]
+}
