@@ -28,13 +28,21 @@ Then in RemNote, go to **Settings → Plugins → Build → Develop from localho
 
 All three plugins use port 8080, so run one at a time: stop the current one with Ctrl+C before starting another.
 
-## Building for upload
+## Installing permanently (unlisted)
 
-```bash
-npm run build
-```
+The plugins are marked `"unlisted": true`, so they won't appear in the public marketplace.
 
-This creates `PluginZip.zip` in that plugin's folder, ready to upload to the RemNote plugin marketplace.
+1. In a plugin's folder, run `npm run build`. This creates `PluginZip.zip` there.
+2. In RemNote, go to **Settings → Plugins → Build** and click **Upload plugin**, then choose that zip.
+3. A RemNote team member reviews the code. The repo must be public for the review.
+4. Once approved, open `https://www.remnote.com/plugins/<id>` to install it:
+   - `https://www.remnote.com/plugins/knowledge_bubble_graph`
+   - `https://www.remnote.com/plugins/remnote_rewind`
+   - `https://www.remnote.com/plugins/rem_reminders`
+
+To update a plugin, bump `version` in its `public/manifest.json`, rebuild and upload again.
+
+See RemNote's docs on [unlisted plugins](https://plugins.remnote.com/advanced/unlisted_plugins) and [submitting plugins](https://plugins.remnote.com/advanced/submitting_plugins).
 
 ## Shortcuts
 
