@@ -1,6 +1,4 @@
 import { declareIndexPlugin, type ReactRNPlugin, SelectionType, WidgetLocation } from '@remnote/plugin-sdk';
-import '../style.css';
-import '../index.css';
 import { loadRings } from '../lib/reminders';
 import { fireDue, SETTINGS, syncTodoReminders } from '../lib/scheduler';
 

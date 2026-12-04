@@ -55,4 +55,4 @@ See RemNote's docs on [unlisted plugins](https://plugins.remnote.com/advanced/un
 
 ## License
 
-Each plugin is built on RemNote's official plugin template (MIT, © RemNote Inc.). See the `LICENSE` file in each folder.
+MIT. The plugins are built on RemNote's official plugin template (MIT, © RemNote Inc.). See [LICENSE](LICENSE).

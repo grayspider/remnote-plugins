@@ -1,6 +1,4 @@
 import { declareIndexPlugin, type ReactRNPlugin, WidgetLocation } from '@remnote/plugin-sdk';
-import '../style.css';
-import '../index.css';
 
 async function onActivate(plugin: ReactRNPlugin) {
   await plugin.app.registerWidget('rewind', WidgetLocation.Popup, {
