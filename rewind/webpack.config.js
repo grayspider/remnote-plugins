@@ -5,7 +5,6 @@ var path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const { ESBuildMinifyPlugin } = require('esbuild-loader');
 const { ProvidePlugin, BannerPlugin } = require('webpack');
-const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 const ReactRefreshWebpackPlugin = require('@pmmmwh/react-refresh-webpack-plugin');
 
 const CopyPlugin = require('copy-webpack-plugin');
@@ -52,7 +51,9 @@ const config = {
       {
         test: /\.css$/i,
         use: [
-          isDevelopment ? 'style-loader' : MiniCssExtractPlugin.loader,
+          // Always inject CSS from the JS bundle: RemNote doesn't load separate
+          // per-widget .css files for sandboxed marketplace plugins.
+          'style-loader',
           { loader: 'css-loader', options: { url: false } },
           'postcss-loader',
         ],
@@ -60,11 +61,6 @@ const config = {
     ],
   },
   plugins: [
-    isDevelopment
-      ? undefined
-      : new MiniCssExtractPlugin({
-          filename: '[name].css',
-        }),
     new HtmlWebpackPlugin({
       templateContent: `
       <body></body>
